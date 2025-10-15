@@ -82,3 +82,11 @@ Follow the prompts to manage your tasks.
 🔎Add search or filter functionality
 
 🔔Add notifications or reminders
+
+.  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+
+#EXAMPLE📌
+
+<img width="911" height="871" alt="To-Do List 1" src="https://github.com/user-attachments/assets/40c62bd8-42de-47c4-bfdb-e48bf4ee309e" />
+<img width="649" height="533" alt="To-Do List 2" src="https://github.com/user-attachments/assets/7b438d59-5fa4-40a9-96d6-e728cffcbce6" />
+<img width="671" height="589" alt="To-Do List 3" src="https://github.com/user-attachments/assets/0dd98c44-5e57-4852-b208-a629f7741e77" />
