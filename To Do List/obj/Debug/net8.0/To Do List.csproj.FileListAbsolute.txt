@@ -1,0 +1,14 @@
+D:\projects\To Do List\To Do List\bin\Debug\net8.0\To Do List.exe
+D:\projects\To Do List\To Do List\bin\Debug\net8.0\To Do List.deps.json
+D:\projects\To Do List\To Do List\bin\Debug\net8.0\To Do List.runtimeconfig.json
+D:\projects\To Do List\To Do List\bin\Debug\net8.0\To Do List.dll
+D:\projects\To Do List\To Do List\bin\Debug\net8.0\To Do List.pdb
+D:\projects\To Do List\To Do List\obj\Debug\net8.0\To Do List.GeneratedMSBuildEditorConfig.editorconfig
+D:\projects\To Do List\To Do List\obj\Debug\net8.0\To Do List.AssemblyInfoInputs.cache
+D:\projects\To Do List\To Do List\obj\Debug\net8.0\To Do List.AssemblyInfo.cs
+D:\projects\To Do List\To Do List\obj\Debug\net8.0\To Do List.csproj.CoreCompileInputs.cache
+D:\projects\To Do List\To Do List\obj\Debug\net8.0\To Do List.dll
+D:\projects\To Do List\To Do List\obj\Debug\net8.0\refint\To Do List.dll
+D:\projects\To Do List\To Do List\obj\Debug\net8.0\To Do List.pdb
+D:\projects\To Do List\To Do List\obj\Debug\net8.0\To Do List.genruntimeconfig.cache
+D:\projects\To Do List\To Do List\obj\Debug\net8.0\ref\To Do List.dll
